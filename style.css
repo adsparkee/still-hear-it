@@ -1,0 +1,6 @@
+@font-face{font-family:Fredoka;src:url(fredoka.ttf);font-weight:300 700}
+body{margin:0;background:#fbe9d7;color:#33203a;font:18px/1.6 Fredoka,system-ui,sans-serif}
+main{max-width:640px;margin:0 auto;padding:56px 24px 72px}
+img{width:132px;border-radius:50%;display:block}
+h1{font-size:44px;line-height:1.1;margin:24px 0 8px;font-weight:600}h2{font-size:22px;margin:36px 0 6px;font-weight:600}
+p{margin:0 0 14px}a{color:#8a3b1e}ul{padding-left:20px}
